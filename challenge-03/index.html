@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSS2 Timetable-First term</title>
+</head>
+<body>
+  <p>Lukman Abdulmalik Olayinka</p>
+  <p>Challenge-03</p>
+  <time datetime="2026-12-16">December 16,2026</time>
+  <hr>
+  
+  <table>
+    <caption>JSS 2B Weekly Timetable-First Term</caption>
+
+
+    <colgroup>
+        <col>
+        <col span="5">
+        </colgroup>
+
+        <thead>
+           <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Monday</th>
+            <th scope="col">Tuesday</th>
+            <th scope="col">Wednesday</th>
+            <th scope="col">Thursday</th>
+            <th scope="col">Friday</th>
+           </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">8:00</th>
+                <td colspan="5">ASSEMBLY</td>
+            </tr>
+            <tr>
+                <th scope="row">8:20</th>
+                <td rowspan="2">Mathematics (double)</td>
+                <td>English</td>
+                <td rowspan="2">Basic science (double)</td>
+                <td>Mathematics</td>
+                <td>C.R.S</td>
+            </tr>
+            <tr>
+                <th scope="row">9:00</th>
+                <td>Social Studies</td>
+                <td>English</td>
+                <td>Mathematics</td>
+            </tr>
+            <tr>
+                <th scope="row">9:40</th>
+                <td colspan="5">SHORT BREAK</td>
+            </tr>
+            <tr>
+               <th scope="row">10:00</th>
+               <td>English</td>
+               <td rowspan="2">Computer Studies (double)</td>
+               <td>Mathematics</td>
+               <td rowspan="2">Agric Science (double)</td>
+               <td>French</td>
+            </tr>
+            <tr>
+                <th scope="row">10:40</th>
+                <td>Civic Education</td>
+                <td>English</td>
+                <td>Home Economics</td>
+            </tr>
+            <tr>
+                <th scope="row">11:20</th>
+                <td colspan="5">LUNCH BREAK</td>
+            </tr>
+            <tr>
+                <th scope="row">12:00</th>
+                <td>Fine Art</td>
+                <td>Mathematics</td>
+                <td rowspan="2">P.H.E (double)</td>
+                <td>Yoruba</td>
+                <td rowspan="2">Clubs & Societies (double)</td>
+            </tr>
+            <tr>
+                <th scope="row">12:40</th>
+                <td>Business Studies</td>
+                <td>Igbo</td>
+                <td>Music</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th scope="row">Periods</th>
+                <td>6</td>
+                <td>6</td>
+                <td>6</td>
+                <td>6</td>
+                <td>6</td>
+            </tr>
+        </tfoot>
+  </table>
+  <p>
+    <strong>How rowspan values were calculated:</strong>Each time 
+    represents a single 40-minutes class period.Whenever a subject
+    is marked as a "(double)" period,it occupies two time slots
+    vertically,requiring a <code>rowspan="2"</code> attribute
+    .
+  </p>
+</body>
+</html>
