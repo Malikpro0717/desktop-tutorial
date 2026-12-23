@@ -117,8 +117,128 @@
             <P>
                 <label for="gradyear">Graduation Year</label>
                 <input type="number" id="gradyear" name="gradyear"
-                min="1985" max="2026">
+                min="1985" max="2026" required>
             </P>
+           </fieldset>
+
+           <fieldset>
+            <legend>Years of Experience</legend>
+
+            <p>
+                <input type="radio" id="exp1" name="exp1" value="0-1" required>
+                <label for="exp1">0-1 Year</label>
+            </p>
+
+            <p>
+                <input type="radio" id="exp2" name="exp2" value="2-4">
+                <label for="exp2">2-4 Years</label>
+            </p>
+
+            <p>
+                <input type="radio" id="exp3" name="exp3" value="5-7">
+                <label for="exp3">5-7 Years</label>
+            </p>
+
+            <p>
+                <input type="radio" id="exp4" name="exp4" value="8+">
+                <label for="exp4">8+ Years</label>
+            </p>
+           </fieldset>
+
+           <fieldset>
+            <legend>Technical Skills</legend>
+
+            <p>
+                <input type="checkbox" id="skill-1" name="skill[]" value="html">
+                <label for="skill-1">HTML</label>
+            </p>
+            <p>
+                <input type="checkbox" id="skill-2" name="skill[]" value="css">
+                <label for="skill-2">CSS</label>
+            </p>
+            <p>
+                <input type="checkbox" id="skill-3" name="skill[]" value="java">
+                <label for="skill-3">Javascript</label>
+            </p>
+            <p>
+                <input type="checkbox" id="skill-4" name="skill[]" value="python">
+                <label for="skill-4">Python</label>
+            </p>
+            <p>
+                <input type="checkbox" id="skill-5" name="skill[]" value="cybersecurity">
+                <label for="skill-5">Cybersecurity</label>
+            </p>
+            <p>
+                <input type="checkbox" id="skill-6" name="skill[]" value="database">
+                <label for="skill-6">SQL/ Database</label>
+            </p>
+            <p>
+                <input type="checkbox" id="skill-7" name="skill[]" value="frontend">
+                <label for="skill-7">Frontend</label>
+            </p>
+            <p>
+                <input type="checkbox" id="skill-8" name="skill[]" value="html">
+                <label for="skill-8">Backend</label>
+            </p>
+           </fieldset>
+           <fieldset>
+            <p>
+             <label for="confidence">Confidence with Git(1-10):</label>
+             <input type="range" name="confidence" id="confidence"
+             min="1" max="10" value="5" required>
+            </p>
+
+            <p>
+                <label for="smonth">Available Month:</label>
+                <input type="month" id="smonth" name="smonth" min="2026-12" required>
+            </p>
+
+            <p>
+                <label for="bio">Brief Summary of Projects:</label>
+            </p>
+            <p>
+                <textarea name="bio" id="bio" rows="4"
+                 cols="50" required></textarea>
+            </p>
+           </fieldset>
+
+           <fieldset>
+            <legend>Documents</legend>
+
+            <p>
+                <label for="cv">Curriculum Vitae (PDF only)</label>
+                <input type="file" id="cv" name="cv" 
+                accept="pdf,application/pdf" required>
+            </p>
+
+            <p>
+                <label for="certificate">Certificate (Multiple PDF /images)</label>
+                <input type="file" id="certificate" name="certificate"
+                 accept="pdf,image/*">
+            </p>
+           </fieldset>
+
+           <fieldset>
+            <legend>Declaration</legend>
+
+            <p>
+                <input type="checkbox" id="declaration" name="declaration"
+                value="agreed" required>
+                <label for="declaration">I confirm that all the information
+                    and documents submitted are true and accurate.
+                </label>
+            </p>
+
+            <p>
+                <label for="interview">Preferred Interview Time:</label>
+                <input type="time" id="interview" name="interview" 
+                min="9:00" max="17:00" required>
+            </p>
+
+            <p>
+                <button type="submit">Submit Application</button>
+                <button type="submit" formaction="/savedraft" formnovalidate>Save Draft</button>
+            </p>
            </fieldset>
         </form>
     </main>
