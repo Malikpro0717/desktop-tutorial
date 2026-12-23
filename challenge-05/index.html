@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malik's Tech | Job Application</title>
+</head>
+<body>
+    <p><strong>Lukman Abdulmalik Olayinka</strong></p>
+    <p>challenge-05</p>
+    <time datetime="2026-12-22">December 22,2026</time>
+    <hr>
+     <header>
+    <h1>Malik's Tech - Engineering Application</h1>
+    <p>Please fill out all the required fields accurately.</p>
+    </header>
+
+    <main>
+        <form action="/submit-application" method="post" 
+        enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+            <p>
+                <label for="job">Job Reference code:</label>
+            <input type="text" id="job" name="job" value="Yk-2026-647" readonly>
+        </p>
+
+        <input type="hidden" id="app-source" name="application-source"
+        value="career portal">
+
+        <p>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" required>
+        </p>
+
+        <p>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" required>
+        </p>
+
+        <p>
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" min="1985-12-30"
+            max="2026-12-30" required>
+        </p>
+
+        <p>
+            <label for="nin">National Identification Number</label>
+            <input type="text" id="nin" name="nin" inputmode="numeric"
+            pattern="/d{11}" maxlength="11" title="NIN must be exactly 11 digits"
+            required>
+        </p>
+
+        <p>
+            <label for="badge">Staff ID Badge Color</label>
+            <input type="color" id="badge" name="badge" value="#0a66c2">
+        </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <p>
+                <label for="mail">Email</label>
+                <input type="email" id="mail" name="mail" required>
+            </p>
+
+            <p>
+                <label for="pnum">Phone Number:</label>
+                <input type="tel" id="pnum" name="pnum"
+                pattern="0[789][01]\d{8}" maxlength="11" required>
+            </p>
+
+            <p>
+                <label for="linkedin">Linkedin Profile:</label>
+                <input type="url" id="linkedin" name="linkedin" 
+                pattern="https://www.linked.com" required>
+            </p>
+
+            <p>
+                <label for="cities">City of Residence</label>
+                <input type="search" name="cities" id="cities" 
+                autocomplete="address-level2" required>
+                <datalist id="nigerian-cities">
+                     <option value="Lagos">
+                     <option value="Ibadan">
+                     <option value="Oyo">
+                     <option value="Iseyin">
+                     <option value="Abeokuta">
+                     <option value="Ilorin">
+                     <option value="Osun">
+                </datalist>
+            </p>
+        </fieldset>
+
+           <fieldset>
+            <legend>Education</legend>
+              <P>
+            <label for="dgree">Highest Degree:</label>
+            <select name="dgree" id="dgree" required>
+               <option value="">--Choose your Degree</option>
+               <optgroup label="Undergraduate &amp; Diploma">
+                  <option value="ond">OND</option>
+                  <option value="hnd">HND</option>
+                  <option value="bsc">B.Sc.</option>
+                  <option value="beng">B.Eng.</option>
+               </optgroup>
+               <optgroup label="postgraduate">
+                   <option value="pgd">PGD</option>
+                   <option value="msc">M.Sc.</option>
+                   <option value="mba">MBA</option>
+                   <option value="phd">Ph.D.</option>
+               </optgroup>
+            </select>
+            </P>
+            <P>
+                <label for="gradyear">Graduation Year</label>
+                <input type="number" id="gradyear" name="gradyear"
+                min="1985" max="2026">
+            </P>
+           </fieldset>
+        </form>
+    </main>
+</body>
+</html>
